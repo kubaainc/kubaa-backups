@@ -273,6 +273,14 @@
    "recurringInterval": "yearly",
    "type": "expense",
    "y": 2026
+  },
+  "-P7ng3qthzR_aYQihkQ7": {
+   "amt": 84,
+   "cat": "Software & Abos",
+   "date": "2026-12",
+   "desc": "X Abo",
+   "type": "expense",
+   "y": 2026
   }
  },
  "invoiceFiles": {
@@ -1089,20 +1097,19 @@
    "y": 2026
   },
   "-P0OaMqcDQDYeGauCWyG": {
-   "amt": 400,
+   "amt": 500,
    "cat": "Webseite",
    "client": "Claudia Huber",
    "date": "2026-09",
    "desc": "Landingpage",
    "group": "Claudia Huber",
-   "h": 8,
-   "issuedDate": "2026-11-15",
+   "h": 10,
    "nr": "2026-031",
    "paid": false,
    "positions": [
     {
      "label": "Eigene landingpage",
-     "qty": 8,
+     "qty": 10,
      "rate": 50
     }
    ],
