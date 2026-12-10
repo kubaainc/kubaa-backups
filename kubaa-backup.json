@@ -919,7 +919,7 @@
    "costSub": 510,
    "costTravel": 36.239999999999995,
    "date": "2026-11",
-   "desc": "Beratung  - Akustikpanele",
+   "desc": "Akustikpanele",
    "eigenbelege": {
     "p0e9n0": {
      "address": "Kanalweg 58\n76149 Karlsruhe",
@@ -1119,26 +1119,29 @@
    "y": 2026
   },
   "-P0REuJaRK8Dgkl-UHtD": {
-   "amt": 80,
+   "amt": 70,
    "cat": "Webseite",
    "client": "Sandra-Hösl.de",
    "date": "2026-12",
-   "desc": "Hostingkosten",
+   "desc": "Hostingkosten Mai - Dezember 2026",
    "group": "Sandra-Hösl.de",
-   "h": 8,
+   "h": 7,
+   "issuedDate": "2026-12-09",
+   "note": "Die Rechnung wurde bereits beglichen.",
    "nr": "2026-18",
-   "paid": false,
+   "paid": true,
+   "paidDate": "2026-12-09",
    "positions": [
     {
      "label": "Weiterverrechnung Vercel",
-     "qty": 8,
+     "qty": 7,
      "rate": 10
     }
    ],
    "produkt": "Sandra-Hoesl.de",
    "recurring": true,
    "recurringInterval": "yearly",
-   "status": "vorgemerkt",
+   "status": "paid",
    "warn": "Rechnung im Dezember stellen",
    "y": 2026
   },
