@@ -1192,14 +1192,14 @@
    "y": 2026
   },
   "-P3lZtvfHEYWT7W-SkKZ": {
-   "amt": 1000,
+   "amt": 1300,
    "cat": "Webseite",
    "client": "Claudia Dewald",
-   "date": "2026-10",
+   "date": "2026-12",
    "desc": "Webseite",
    "group": "Claudia Dewald",
-   "h": 20,
-   "issuedDate": "2026-10-28",
+   "h": 23,
+   "issuedDate": "2026-12-14",
    "nr": "2026-029",
    "paid": false,
    "positions": [
@@ -1207,10 +1207,15 @@
      "label": "Webentwicklung & -Anpassung",
      "qty": 20,
      "rate": 50
+    },
+    {
+     "label": "Logo, Visitenkarte, Rechnungsbogen",
+     "qty": 3,
+     "rate": 100
     }
    ],
    "produkt": "Claudia-Dewald.de",
-   "status": "planned",
+   "status": "open",
    "warn": "",
    "y": 2026
   },
@@ -5138,7 +5143,8 @@
   }
  },
  "settings": {
-  "lastBackup": "2026-11-15"
+  "lastBackup": "2026-11-15",
+  "lastTimerProduct": "Claudia-Dewald.de"
  },
  "taxData": {
   "2023": {
@@ -5172,6 +5178,24 @@
    "salary": 0,
    "taxPaid": 0,
    "taxPaidDate": "2026-11-15"
+  }
+ },
+ "timeEntries": {
+  "-P8ns1tRm0tZqIG-8DMc": {
+   "billed": false,
+   "date": "2026-12-14",
+   "h": 0.5,
+   "nb": true,
+   "note": "Mail beantwortet, warte auf Sandra Freigabe.",
+   "produkt": "Sandra-Hoesl.de"
+  },
+  "-P8nsBDZ2ohUUaOT-zJ2": {
+   "billed": false,
+   "date": "2026-12-14",
+   "h": 0.25,
+   "nb": true,
+   "note": "Rechnung geschrieben, Farbe und Texte gemerged, Mail zurückversendet.",
+   "produkt": "Claudia-Dewald.de"
   }
  }
 }
