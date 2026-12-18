@@ -1201,7 +1201,8 @@
    "h": 23,
    "issuedDate": "2026-12-14",
    "nr": "2026-029",
-   "paid": false,
+   "paid": true,
+   "paidDate": "2026-12-17",
    "positions": [
     {
      "label": "Webentwicklung & -Anpassung",
@@ -1215,7 +1216,7 @@
     }
    ],
    "produkt": "Claudia-Dewald.de",
-   "status": "open",
+   "status": "paid",
    "warn": "",
    "y": 2026
   },
